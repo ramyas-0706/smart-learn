@@ -1,0 +1,32 @@
+{
+  "name": "smart-learning",
+  "version": "1.0.0",
+  "description": "Professional Learning Management System (LMS) Platform",
+  "main": "Untitled-1.js",
+  "scripts": {
+    "start": "node Untitled-1.js",
+    "dev": "nodemon Untitled-1.js",
+    "server": "node Untitled-1.js"
+  },
+  "keywords": [
+    "lms",
+    "learning",
+    "education",
+    "courses",
+    "platform"
+  ],
+  "author": "Smart Learning Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "helmet": "^7.2.0",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
